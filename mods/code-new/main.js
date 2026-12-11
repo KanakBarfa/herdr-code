@@ -102,6 +102,7 @@ export default class CodeNew extends View {
         this.close();
         cx.notify();
       })
+      .on_action("overlay.close", (_e, cx) => { this.close(); cx.stop_propagation(); })
       .child(div().text_size(14).font_semibold().child("Open folder in Code"))
       .child(h_flex().gap(6).items_center()
         .child(div().flex_1().min_w(0).h(32).px(8).flex().items_center().rounded(5).border_1().border_color(t.accent).bg(t.background)
