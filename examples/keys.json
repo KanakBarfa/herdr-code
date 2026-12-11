@@ -1,0 +1,21 @@
+{
+  "global": {
+    "ctrl-alt-c": "mod.open:code-new"
+  },
+  "mod:code": {
+    "alt-f": "code.find",
+    "ctrl-f": "code.find",
+    "f3": "code.find_next",
+    "shift-f3": "code.find_prev",
+    "ctrl-p": "code.quick_open",
+    "ctrl-shift-f": "code.search",
+    "ctrl-shift-g": "code.git",
+    "ctrl-shift-e": "code.files",
+    "ctrl-s": "code.save",
+    "ctrl-w": "code.close_doc",
+    "ctrl-shift-v": "code.preview",
+    "ctrl-b": "code.toggle_sidebar",
+    "alt-left": "code.back",
+    "alt-right": "code.forward"
+  }
+}

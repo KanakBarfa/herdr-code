@@ -1,0 +1,105 @@
+{
+  "place": "none",
+  "title": "Code",
+  "focusable": true,
+  "palette": [
+    {
+      "title": "Code: New code tab",
+      "command": "mod.open",
+      "args": {
+        "name": "code-new"
+      },
+      "words": "vscode editor open folder"
+    },
+    {
+      "title": "Code: Go to file",
+      "command": "code.quick_open",
+      "words": "quick open find file"
+    },
+    {
+      "title": "Code: Search in files",
+      "command": "code.search",
+      "words": "grep find text"
+    },
+    {
+      "title": "Code: Source control",
+      "command": "code.git",
+      "words": "git commit stage"
+    },
+    {
+      "title": "Code: Explorer",
+      "command": "code.files",
+      "words": "tree files"
+    },
+    {
+      "title": "Code: Save file",
+      "command": "code.save",
+      "words": "write"
+    },
+    {
+      "title": "Code: Close file",
+      "command": "code.close_doc",
+      "words": "editor tab"
+    },
+    {
+      "title": "Code: Toggle Markdown/SVG preview",
+      "command": "code.preview",
+      "words": "markdown render md"
+    },
+    {
+      "title": "Code: Toggle sidebar",
+      "command": "code.toggle_sidebar",
+      "words": "hide explorer"
+    },
+    {
+      "title": "Code: Go back",
+      "command": "code.back",
+      "words": "navigate history"
+    },
+    {
+      "title": "Code: Go forward",
+      "command": "code.forward",
+      "words": "navigate history"
+    },
+    {
+      "title": "Code: Git Graph",
+      "command": "code.graph",
+      "words": "git log history commits branches"
+    },
+    {
+      "title": "Code: Switch branch",
+      "command": "code.branch",
+      "words": "git checkout branch create"
+    },
+    {
+      "title": "Code: Fetch",
+      "command": "code.fetch",
+      "words": "git fetch remote"
+    },
+    {
+      "title": "Code: File history",
+      "command": "code.history",
+      "words": "git log file commits"
+    },
+    {
+      "title": "Code: Find in file",
+      "command": "code.find",
+      "words": "search ctrl-f cmd-f"
+    },
+    {
+      "title": "Code: Switch worktree",
+      "command": "code.switch_worktree",
+      "words": "worktree wt agent folder open"
+    },
+    {
+      "title": "Code: Show worktrees",
+      "command": "code.worktrees",
+      "words": "worktree wt agents list remove prune"
+    },
+    {
+      "title": "Code: Reset zoom",
+      "command": "code.zoom_reset",
+      "words": "font size zoom image ctrl scroll"
+    }
+  ]
+}
